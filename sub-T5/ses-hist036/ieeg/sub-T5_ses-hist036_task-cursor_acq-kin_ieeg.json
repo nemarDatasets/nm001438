@@ -1,0 +1,15 @@
+{
+  "TaskName": "cursor",
+  "TaskDescription": "Continuous 2D cursor/target kinematics and decoder velocity (historical archive, MISC channels).",
+  "SamplingFrequency": 50.0,
+  "PowerLineFrequency": 60,
+  "RecordingDuration": 1169.1,
+  "RecordingType": "continuous",
+  "iEEGReference": "n/a",
+  "SoftwareFilters": "n/a",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 0,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 8
+}

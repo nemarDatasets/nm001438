@@ -1,0 +1,30 @@
+{
+  "onset": {
+    "Description": "Trial start time relative to recording start",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Trial duration",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Task block label and trial success outcome",
+    "Levels": {
+      "cursor_success": "Closed-loop cursor trial (successful)",
+      "keyboard_success": "Closed-loop keyboard trial (successful)",
+      "keyboard_failure": "Closed-loop keyboard trial (unsuccessful)",
+      "cursor_failure": "Closed-loop cursor trial (unsuccessful)",
+      "fitts_success": "Closed-loop fitts trial (successful)",
+      "fitts_failure": "Closed-loop fitts trial (unsuccessful)"
+    }
+  },
+  "game_name": {
+    "Description": "Original block task name (e.g., cursor, keyboard)"
+  },
+  "success": {
+    "Description": "Trial success indicator (1 = success, 0 = failure)"
+  },
+  "block_num": {
+    "Description": "Block number within the session"
+  }
+}

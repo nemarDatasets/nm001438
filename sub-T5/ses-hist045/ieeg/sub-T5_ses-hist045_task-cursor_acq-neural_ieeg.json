@@ -1,0 +1,20 @@
+{
+  "TaskName": "cursor",
+  "TaskDescription": "Closed-loop 2D cursor control session (historical archive) by BrainGate2 participant T5.",
+  "SamplingFrequency": 50.0,
+  "PowerLineFrequency": 60.0,
+  "SoftwareFilters": {
+    "BinnedThresholdCrossingRate": {
+      "BinSizeMs": 20,
+      "Note": "Threshold-crossing spike rates binned at 20 ms (50 Hz) as released in Dryad doi:10.5061/dryad.1jwstqk6g."
+    }
+  },
+  "iEEGReference": "n/a",
+  "RecordingDuration": 304.14,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 192,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 0
+}

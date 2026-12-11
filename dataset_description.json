@@ -1,0 +1,51 @@
+{
+  "Name": "Data from: Long-term unsupervised recalibration of cursor BCIs",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "BrainGate2 PRI-T Cursor BCI Processing Pipeline (Wilson et al., 2026)",
+      "Description": "192-channel Utah-array threshold crossings binned at 20 ms (50 Hz in historical/new .mat sessions) and 100 ms (10 Hz in one_month_recal Fitts CSV blocks) as released in Dryad doi:10.5061/dryad.1jwstqk6g."
+    },
+    {
+      "Name": "NEMAR BIDS-iEEG Converter",
+      "Version": "1.0.0"
+    }
+  ],
+  "License": "CC0-1.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Wilson, Guy",
+    "Stein, Elias",
+    "Kamdar, Foram",
+    "Avansino, Donald",
+    "Pun, Tsam",
+    "Gross, Ronnie",
+    "Hosman, Tommy",
+    "Singer-Clark, Tyler",
+    "Kapitonava, Anastasia",
+    "Hochberg, Leigh",
+    "Simeral, John",
+    "Shenoy, Krishna",
+    "Druckmann, Shaul",
+    "Henderson, Jaimie",
+    "Willett, Francis"
+  ],
+  "EthicsApprovals": [
+    "The trial is conducted under an Investigational Device Exemption provided by the US Food and Drug Administration (Caution—Investigational Device, Limited by Federal Law to Investigational Use) and is approved by the institutional review boards of Stanford University Medical Center (protocol 52060), Brown University (0809992560) and Mass General Brigham (2009P000505 and 2011P001036) and the Department of Veterans Affairs Providence Institutional Review Board (1633692)."
+  ],
+  "ReferencesAndLinks": [
+    "https://datadryad.org/dataset/doi:10.5061/dryad.1jwstqk6g",
+    "https://doi.org/10.1038/s41551-025-01536-z",
+    "https://doi.org/10.1101/2023.02.03.527022",
+    "https://github.com/guyhwilson/nonstationarities"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.1jwstqk6g",
+      "DOI": "10.5061/dryad.1jwstqk6g",
+      "Version": "4"
+    }
+  ],
+  "HowToAcknowledge": "Please cite Wilson et al. (2026), Nature Biomedical Engineering (doi:10.1038/s41551-025-01536-z) and Dryad doi:10.5061/dryad.1jwstqk6g."
+}

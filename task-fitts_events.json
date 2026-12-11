@@ -1,0 +1,22 @@
+{
+  "onset": {
+    "Description": "State segment onset relative to block start",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "State segment duration",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Fitts task game state segment",
+    "Levels": {
+      "fitts_success": "Fitts task game state 2 (fitts_success)",
+      "fitts_play": "Fitts task game state 0 (fitts_play)",
+      "fitts_hover": "Fitts task game state 1 (fitts_hover)",
+      "fitts_failure": "Fitts task game state 3 (fitts_failure)"
+    }
+  },
+  "state_code": {
+    "Description": "Raw integer game state (0=play, 1=hover, 2=success, 3=failure)"
+  }
+}

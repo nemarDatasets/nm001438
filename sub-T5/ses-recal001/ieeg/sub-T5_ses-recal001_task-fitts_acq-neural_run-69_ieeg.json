@@ -1,0 +1,20 @@
+{
+  "TaskName": "fitts",
+  "TaskDescription": "Online closed-loop Fitts 2D cursor-control recalibration block (one_month_recal) by participant T5.",
+  "SamplingFrequency": 10.0,
+  "PowerLineFrequency": 60.0,
+  "SoftwareFilters": {
+    "BinnedSpikeCounts": {
+      "BinSizeMs": 100,
+      "Note": "192-channel binned threshold-crossing spike counts logged at 10 Hz on the xPC real-time task clock."
+    }
+  },
+  "iEEGReference": "n/a",
+  "RecordingDuration": 1199.8,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 192,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 0
+}

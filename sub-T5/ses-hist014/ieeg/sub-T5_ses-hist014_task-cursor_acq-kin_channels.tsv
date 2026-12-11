@@ -1,0 +1,9 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	status	status_description
+cursor_pos_x	MISC	n/a	n/a	n/a	50	good	Auxiliary behavioral/kinematic stream: cursor_pos_x
+cursor_pos_y	MISC	n/a	n/a	n/a	50	good	Auxiliary behavioral/kinematic stream: cursor_pos_y
+target_pos_x	MISC	n/a	n/a	n/a	50	good	Auxiliary behavioral/kinematic stream: target_pos_x
+target_pos_y	MISC	n/a	n/a	n/a	50	good	Auxiliary behavioral/kinematic stream: target_pos_y
+dec_vel_x	MISC	n/a	n/a	n/a	50	good	Auxiliary behavioral/kinematic stream: dec_vel_x
+dec_vel_y	MISC	n/a	n/a	n/a	50	good	Auxiliary behavioral/kinematic stream: dec_vel_y
+on_target	MISC	n/a	n/a	n/a	50	good	Auxiliary behavioral/kinematic stream: on_target
+block_num	MISC	n/a	n/a	n/a	50	good	Auxiliary behavioral/kinematic stream: block_num
