@@ -1,0 +1,122 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Wilson, Guy": {
+      "orcid": "0000-0003-0961-1994"
+    },
+    "Stein, Elias": {},
+    "Kamdar, Foram": {
+      "orcid": "0009-0000-2734-3247"
+    },
+    "Avansino, Donald": {
+      "orcid": "0000-0002-7974-0153"
+    },
+    "Pun, Tsam": {},
+    "Gross, Ronnie": {},
+    "Hosman, Tommy": {},
+    "Singer-Clark, Tyler": {
+      "orcid": "0000-0001-8636-5075"
+    },
+    "Kapitonava, Anastasia": {},
+    "Hochberg, Leigh": {
+      "orcid": "0000-0003-0261-2273"
+    },
+    "Simeral, John": {
+      "orcid": "0000-0002-6855-1963"
+    },
+    "Shenoy, Krishna": {
+      "orcid": "0000-0003-1534-9240"
+    },
+    "Druckmann, Shaul": {
+      "orcid": "0000-0003-0068-3377"
+    },
+    "Henderson, Jaimie": {
+      "orcid": "0000-0002-3276-2267"
+    },
+    "Willett, Francis": {
+      "orcid": "0000-0002-2652-8511",
+      "affiliations": [
+        {
+          "name": "Stanford University",
+          "identifier": "https://ror.org/00f54p054",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.1jwstqk6g",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41551-025-01536-z",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1101/2023.02.03.527022",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001438",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001438",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Data from: Long-term unsupervised recalibration of cursor BCIs",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "5.97 GB (801 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Longitudinal closed-loop 2D cursor-control recordings from intracortical brain-computer interface (BCI) use by participant T5 in the BrainGate2 pilot clinical trial. The data are 192-channel Utah-array threshold crossings across 104 sessions (about 68 hours), with cursor and target kinematics and trial event annotations. They support research on long-term unsupervised decoder recalibration and neural signal nonstationarity. This is a BIDS derivative of the Dryad release accompanying Wilson et al.",
+  "methods_description": "192-channel Utah-array threshold crossings were binned at 20 ms (50 Hz) for historical and new sessions, and at 100 ms (10 Hz) for one-month recalibration Fitts task blocks. Recordings were converted to BrainVision format with companion cursor/target kinematics and event files. One session with a flipped-pedestal cable ordering was corrected.",
+  "keywords": [
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "intracortical recording"
+    },
+    {
+      "term": "Utah array"
+    },
+    {
+      "term": "cursor control"
+    },
+    {
+      "term": "decoder recalibration"
+    },
+    {
+      "term": "neural nonstationarity"
+    },
+    {
+      "term": "BrainGate2"
+    }
+  ],
+  "source_hash": "2bf51cb7235d6ad2f0e186e0b39436e117a77a79ade54e8a12994a472a774b16"
+}
