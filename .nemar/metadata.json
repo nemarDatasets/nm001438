@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Data from: Long-term unsupervised recalibration of cursor BCIs",
+  "description": "Longitudinal closed-loop 2D cursor-control recordings from a participant (T5) with intracortical Utah arrays, enrolled in the BrainGate2 pilot clinical trial. The dataset contains binned threshold crossings from 192 channels across 104 sessions (about 68 hours), together with cursor and target kinematics and trial event annotations. It supports research on long-term unsupervised recalibration of intracortical brain-computer interface decoders.",
+  "methods_description": "192-channel Utah-array threshold crossings were binned at 20 ms (50 Hz) for historical and new sessions and at 100 ms (10 Hz) for one-month recalibration Fitts task blocks. The data were converted from the Dryad release into BrainVision ieeg files with companion kinematics and events files. Session dates were replaced by sequential identifiers.",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
   "authors": {
     "Wilson, Guy": {
       "orcid": "0000-0003-0961-1994"
@@ -45,6 +50,28 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "intracortical recording"
+    },
+    {
+      "term": "Utah array"
+    },
+    {
+      "term": "cursor control"
+    },
+    {
+      "term": "decoder recalibration"
+    },
+    {
+      "term": "threshold crossings"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5061/dryad.1jwstqk6g",
@@ -72,51 +99,23 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Data from: Long-term unsupervised recalibration of cursor BCIs",
-  "license": "CC0-1.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "5.97 GB (801 files)"
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "Longitudinal closed-loop 2D cursor-control recordings from intracortical brain-computer interface (BCI) use by participant T5 in the BrainGate2 pilot clinical trial. The data are 192-channel Utah-array threshold crossings across 104 sessions (about 68 hours), with cursor and target kinematics and trial event annotations. They support research on long-term unsupervised decoder recalibration and neural signal nonstationarity. This is a BIDS derivative of the Dryad release accompanying Wilson et al.",
-  "methods_description": "192-channel Utah-array threshold crossings were binned at 20 ms (50 Hz) for historical and new sessions, and at 100 ms (10 Hz) for one-month recalibration Fitts task blocks. Recordings were converted to BrainVision format with companion cursor/target kinematics and event files. One session with a flipped-pedestal cable ordering was corrected.",
-  "keywords": [
-    {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
-    },
-    {
-      "term": "intracortical recording"
-    },
-    {
-      "term": "Utah array"
-    },
-    {
-      "term": "cursor control"
-    },
-    {
-      "term": "decoder recalibration"
-    },
-    {
-      "term": "neural nonstationarity"
-    },
-    {
-      "term": "BrainGate2"
-    }
-  ],
-  "source_hash": "2bf51cb7235d6ad2f0e186e0b39436e117a77a79ade54e8a12994a472a774b16"
+  "source_hash": "54aaaf59a092a5722156f88bea620fe12570f26ab3e85d2878d2e3b648d530c6"
 }
