@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001438-blue)](https://doi.org/10.82901/nemar.nm001438)
+
 # Data from: Long-term unsupervised recalibration of cursor BCIs
 
 ## What this dataset is
